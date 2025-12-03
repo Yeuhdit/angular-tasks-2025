@@ -1,0 +1,11 @@
+.tasks-list { max-width: 600px; margin: 40px auto; }
+.task-card {
+  border: 2px solid #444;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 15px 0;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.done { background: #d4edda !important; border-color: #28a745; }
+.status { font-weight: bold; }

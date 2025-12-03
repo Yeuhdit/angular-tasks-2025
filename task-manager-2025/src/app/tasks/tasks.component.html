@@ -1,0 +1,13 @@
+<!-- // task-manager-2025/src/app/tasks/tasks.component.html -->
+<h1>המשימות שלי</h1>
+
+<div class="tasks-list">
+  <div *ngFor="let task of tasks" class="task-card" [class.done]="task.status === 'done'">
+    <h3>{{ task.name }}</h3>
+    <p>{{ task.description }}</p>
+    <p><strong>תאריך יעד:</strong> {{ task.dueDate }}</p>
+    <span class="status">
+      {{ task.status === 'done' ? '✓ בוצע' : '⏳ ממתין' }}
+    </span>
+  </div>
+</div>
